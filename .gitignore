@@ -1,16 +1,13 @@
-/output*
-/dl
-/.auto.deps
-/.config.cmd
-/.config.old
-/..config.tmp
-/.config
-*.depend
+# Ignorar pastas pesadas de compilação do sistema
+output/
+dl/
+
+# Ignorar arquivos temporários e caches
+.ccache/
 *.o
-/*.patch
-/*.diff
-*.orig
-*.rej
-*~
+*.a
+*.so
+
+# Ignorar arquivos Python compilados se testados no host
+__pycache__/
 *.pyc
-/br.log

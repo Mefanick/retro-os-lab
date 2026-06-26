@@ -1,0 +1,17 @@
+# Ignorar pastas pesadas de compilação do sistema
+output/
+dl/
+
+# Ignorar arquivos temporários e caches
+.ccache/
+*.o
+*.a
+*.so
+
+# Ignorar arquivos Python compilados se testados no host
+__pycache__/
+*.pyc
+
+
+
+
